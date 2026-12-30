@@ -32,7 +32,7 @@ Plain HTML, CSS and vanilla JS, no build step. Copied from the STEM Gift Lab set
 
 ## Analytics
 
-Each page head pushes `site_name` `safe_at_home_parents`, `page_type`, `content_group`, `page_language` (and `calculator_name` on the calculator) and loads the Tag Manager container named in `GTM_ID` (placeholder `GTM-PENDING` until the container exists). `?notrack=1` turns tracking off for a browser; automated browsers are never counted.
+Each page head pushes `site_name` `safe_at_home_parents`, `page_type`, `content_group`, `page_language` (and `calculator_name` on the calculator) and loads Tag Manager container GTM-KS2CQW62 (GTM account "Whewbiks"), which sends to GA4 G-5B6951WJWD (property "safeathomeparents.com" in the Whewbiks GA account). `?notrack=1` turns tracking off for a browser; automated browsers are never counted.
 
 `assets/analytics.js` is the shared file from Vesting Math / STEM Gift Lab / AI Stack Review, plus one event: `checklist_print` (`calculator_name` = `home_safety` or `scam_plan`). It never sends what a visitor types.
 
