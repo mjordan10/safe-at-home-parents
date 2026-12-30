@@ -51,8 +51,6 @@ def page(path, title, desc, page_type, body, content_group=None, extra_head="", 
   <meta charset="utf-8">
 {head_gtm}
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Draft: remove noindex on launch (see LAUNCH-CHECKLIST.md). -->
-  <meta name="robots" content="noindex">
   <title>{html.escape(title)} | {SITE}</title>
   <meta name="description" content="{html.escape(desc)}">
   <link rel="canonical" href="{url}">
@@ -70,7 +68,6 @@ def page(path, title, desc, page_type, body, content_group=None, extra_head="", 
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="draft-banner">Draft site, not public yet.</div>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="logo" href="{rel(path, 'index.html')}">Safe at Home <span>Parents</span></a>
@@ -141,7 +138,7 @@ pages.append(page("index.html", "Help your parent stay safe at home",
 
       <section aria-labelledby="coming-heading">
         <h2 id="coming-heading">Guides on the way</h2>
-        <p>We're buying and testing medical alert systems now. These guides will follow, each with our own test results:</p>
+        <p>These guides are on the way. Each medical alert guide will include our own test results:</p>
         <ul>
           <li>Best medical alert systems, tested</li>
           <li>Medical alerts with no long-term contract</li>
@@ -432,7 +429,8 @@ pages.append(page("about.html", "About us, our editorial policy and how we make 
       <p class="lede">We help adult children set up a parent's home so they can keep living there safely, with tested products, real prices and plain words.</p>
 
       <h2>Who writes this site</h2>
-      <p class="owner-input">Author's note needed: AUTHOR_NAME writes a short, true bio here (why this site exists, your own family experience if you want to share it). No made-up names or credentials.</p>
+      <p><strong>Michael Jordan, founder.</strong> I'm a tech entrepreneur. After researching products for my own parents, I decided to put what I learned in one place, to help other families care for their aging parents with confidence.</p>
+      <p>I'm not a doctor, nurse or care professional. That's why our safety pages go to a credentialed reviewer before they're published, and why every page links to the public health sources it relies on.</p>
 
       <h2>Editorial policy</h2>
       <ul>
@@ -543,7 +541,7 @@ shutil.copy(os.path.join(GEN, "make-gtm-container.cjs"), os.path.join(OUT, "scri
 
 # ---------------- Root files ----------------
 open(os.path.join(OUT, "CNAME"), "w").write("safeathomeparents.com\n")
-open(os.path.join(OUT, "robots.txt"), "w").write("# Draft: blocks all crawlers until launch. See LAUNCH-CHECKLIST.md.\nUser-agent: *\nDisallow: /\n")
+open(os.path.join(OUT, "robots.txt"), "w").write("User-agent: *\nAllow: /\nDisallow: /scripts/\n\nSitemap: https://safeathomeparents.com/sitemap.xml\n")
 urls = [ORIGIN + "/" + ("" if p == "index.html" else p) for p in pages if p != "404.html"]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
     f"  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n"

@@ -1,3 +1,5 @@
-# Draft: blocks all crawlers until launch. See LAUNCH-CHECKLIST.md.
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /scripts/
+
+Sitemap: https://safeathomeparents.com/sitemap.xml

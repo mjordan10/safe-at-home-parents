@@ -1,8 +1,8 @@
 # Safe at Home Parents (safeathomeparents.com)
 
-Draft static site for adult children keeping a parent safe at home. Private repo; nothing is live.
+Static site for adult children keeping a parent safe at home. Live on GitHub Pages at https://safeathomeparents.com (launched Dec 30, 2026).
 
-**Status: draft.** Every page has `<meta name="robots" content="noindex">`, robots.txt blocks all crawlers, and a draft banner shows on every page. GitHub Pages is off and the domain's DNS is not pointed here yet.
+**Status: live.** Pages are indexable (404 stays noindex). robots.txt allows all but /scripts/. IndexNow: `.github/workflows/indexnow.yml` runs `scripts/indexnow-ping.mjs` after each Pages deploy; the key file is the 32-hex `.txt` at the root, keep it.
 
 ## Layout
 
@@ -43,5 +43,5 @@ Make the GTM import file: `node scripts/make-gtm-container.cjs safeathomeparents
 ## Find what still needs the owner
 
 ```
-grep -rn "AUTHOR_NAME\|GTM-PENDING\|noindex\|owner-input" --include=*.html .
+grep -rn "owner-input" --include=*.html .
 ```
