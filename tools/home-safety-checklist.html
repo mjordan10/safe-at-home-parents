@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- Google tag (GA4). Consent first in the EU, UK and Switzerland. ?notrack=1 stops counting this browser. -->
+<script>(function(w,d){var ID='GTM-PENDING',K='ga_consent',N='notrack';try{var q=new URLSearchParams(location.search).get(N);if(q!==null)localStorage.setItem(N,q==='0'?'0':'1');if(localStorage.getItem(N)==='1'){w.siteNoTrack=1;return}}catch(e){}if(navigator.webdriver){w.siteNoTrack=1;return}w.dataLayer=w.dataLayer||[];function g(){dataLayer.push(arguments)}w.gtag=g;var c=null;try{c=localStorage.getItem(K)}catch(e){}g('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});g('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],wait_for_update:500});if(c==='granted'||c==='denied')g('consent','update',{analytics_storage:c});dataLayer.push({'site_name': 'safe_at_home_parents', 'page_language': 'en', 'page_type': 'checklist', 'content_group': 'tools'});dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+ID;d.head.appendChild(s);function set(v){try{localStorage.setItem(K,v)}catch(e){}g('consent','update',{analytics_storage:v});var b=d.getElementById('ga-consent');if(b)b.remove();var m=d.getElementById('ga-choice-msg');if(m)m.textContent=v==='granted'?'Analytics is on for this browser.':'Analytics is off for this browser.'}d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-ga-choice]');if(t)set(t.getAttribute('data-ga-choice'))});var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(!c&&/^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe))/.test(tz))d.addEventListener('DOMContentLoaded',function(){var b=d.createElement('div');b.id='ga-consent';b.setAttribute('role','region');b.setAttribute('aria-label','Cookie choice');b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;max-width:560px;margin:0 auto;background:#fff;color:#222;border:1px solid #ccc;border-radius:8px;padding:14px 16px;box-shadow:0 4px 16px rgba(0,0,0,.15);font:15px/1.4 system-ui,sans-serif;z-index:9999';b.innerHTML='We\u2019d like to use Google Analytics cookies to count visits. No ads, nothing that names you. <a href="/privacy.html">Privacy policy</a><div style="margin-top:10px;display:flex;gap:8px"><button type="button" data-ga-choice="granted" style="padding:6px 14px;cursor:pointer">Allow</button><button type="button" data-ga-choice="denied" style="padding:6px 14px;cursor:pointer">No thanks</button></div>';d.body.appendChild(b)})})(window,document);</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Draft: remove noindex on launch (see LAUNCH-CHECKLIST.md). -->
+  <meta name="robots" content="noindex">
+  <title>Home safety checklist for elderly parents, room by room | Safe at Home Parents</title>
+  <meta name="description" content="A printable, room-by-room home safety checklist for elderly parents, based on the CDC&#x27;s fall prevention checklist: stairs, floors, kitchen, bedroom and bathroom.">
+  <link rel="canonical" href="https://safeathomeparents.com/tools/home-safety-checklist.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Safe at Home Parents">
+  <meta property="og:title" content="Home safety checklist for elderly parents, room by room">
+  <meta property="og:description" content="A printable, room-by-room home safety checklist for elderly parents, based on the CDC&#x27;s fall prevention checklist: stairs, floors, kitchen, bedroom and bathroom.">
+  <meta property="og:url" content="https://safeathomeparents.com/tools/home-safety-checklist.html">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://safeathomeparents.com/#org", "name": "Safe at Home Parents", "url": "https://safeathomeparents.com/"}, {"@type": "WebSite", "@id": "https://safeathomeparents.com/#website", "name": "Safe at Home Parents", "url": "https://safeathomeparents.com/", "publisher": {"@id": "https://safeathomeparents.com/#org"}, "inLanguage": "en"}, {"@type": "WebPage", "@id": "https://safeathomeparents.com/tools/home-safety-checklist.html#page", "url": "https://safeathomeparents.com/tools/home-safety-checklist.html", "name": "Home safety checklist for elderly parents, room by room", "description": "A printable, room-by-room home safety checklist for elderly parents, based on the CDC's fall prevention checklist: stairs, floors, kitchen, bedroom and bathroom.", "isPartOf": {"@id": "https://safeathomeparents.com/#website"}, "inLanguage": "en", "dateModified": "2026-12-30"}]}</script>
+  <meta name="theme-color" content="#1f5f8b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5f8b'/%3E%3Ctext x='16' y='22' font-size='15' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3ESH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="../assets/site.js" defer></script>
+  <script>
+  (function () {
+    'use strict';
+    var KEY = 'sahp_checklist';
+    document.addEventListener('DOMContentLoaded', function () {
+      var f = document.getElementById('checklist');
+      var saved = {};
+      try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+      Array.prototype.forEach.call(f.querySelectorAll('input[type=checkbox]'), function (c) { c.checked = !!saved[c.name]; });
+      f.addEventListener('change', function () {
+        var o = {};
+        Array.prototype.forEach.call(f.querySelectorAll('input[type=checkbox]'), function (c) { if (c.checked) o[c.name] = 1; });
+        try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {}
+      });
+      document.getElementById('print-list').addEventListener('click', function () { window.print(); });
+      document.getElementById('clear-list').addEventListener('click', function () {
+        Array.prototype.forEach.call(f.querySelectorAll('input[type=checkbox]'), function (c) { c.checked = false; });
+        try { localStorage.removeItem(KEY); } catch (e) {}
+      });
+    });
+  })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="draft-banner">Draft site, not public yet.</div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">Safe at Home <span>Parents</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/medical-alert-cost-calculator.html">Cost calculator</a></li>
+          <li><a href="../tools/home-safety-checklist.html" aria-current="page">Safety checklist</a></li>
+          <li><a href="../tools/scam-safe-word-plan.html">Scam plan</a></li>
+          <li><a href="../how-we-test.html">How we test</a></li>
+          <li><a href="../about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <p class="disclosure-line">We earn a commission if you buy through some links on this site, at no extra cost to you. <a href="../disclosure.html">How we make money</a>.</p>
+      <h1>Home safety checklist, room by room</h1>
+      <p class="lede">Walk through your parent's home together and tick each check that's already true. What's left is your to-do list. Print it when you're done.</p>
+      <p class="meta-line">The checks come from the CDC's <a href="https://www.cdc.gov/steadi/pdf/steadi-brochure-checkforsafety-508.pdf" rel="noopener">Check for Safety</a> home fall prevention checklist, read Dec 30, 2026, reworded for families. Your ticks stay in this browser only.</p>
+
+      <form class="checklist" id="checklist">
+        <fieldset class="room">
+          <legend>Stairs and steps, inside and outside</legend>
+          <ul class="checks">
+            <li><label><input type="checkbox" name="c1"> <strong>Nothing left on the stairs.</strong> <span class="fix">If not: Keep papers, shoes, books and other things off the stairs.</span></label></li>
+            <li><label><input type="checkbox" name="c2"> <strong>No broken or uneven steps.</strong> <span class="fix">If not: Fix loose or uneven steps.</span></label></li>
+            <li><label><input type="checkbox" name="c3"> <strong>A light and switch at the top and bottom.</strong> <span class="fix">If not: Have an electrician add a light and a switch at both ends. Glowing switches help.</span></label></li>
+            <li><label><input type="checkbox" name="c4"> <strong>Stairway bulbs working.</strong> <span class="fix">If not: Replace any burned-out bulb.</span></label></li>
+            <li><label><input type="checkbox" name="c5"> <strong>Carpet on the steps is firmly attached.</strong> <span class="fix">If not: Attach it to every step, or take it up and add non-slip rubber treads.</span></label></li>
+            <li><label><input type="checkbox" name="c6"> <strong>Handrails on both sides, the whole length.</strong> <span class="fix">If not: Fix loose rails, and add one to the side that has none.</span></label></li>
+          </ul>
+        </fieldset>
+        <fieldset class="room">
+          <legend>Floors</legend>
+          <ul class="checks">
+            <li><label><input type="checkbox" name="c7"> <strong>A clear path through every room.</strong> <span class="fix">If not: Move furniture so your parent doesn't have to walk around it.</span></label></li>
+            <li><label><input type="checkbox" name="c8"> <strong>No loose throw rugs.</strong> <span class="fix">If not: Take them out, or hold them down with double-sided tape or a non-slip backing.</span></label></li>
+            <li><label><input type="checkbox" name="c9"> <strong>Nothing on the floor to trip on.</strong> <span class="fix">If not: Pick up papers, shoes and boxes.</span></label></li>
+            <li><label><input type="checkbox" name="c10"> <strong>No cords across walkways.</strong> <span class="fix">If not: Coil or tape cords to the wall, or have an outlet added.</span></label></li>
+          </ul>
+        </fieldset>
+        <fieldset class="room">
+          <legend>Kitchen</legend>
+          <ul class="checks">
+            <li><label><input type="checkbox" name="c11"> <strong>Everyday things within easy reach.</strong> <span class="fix">If not: Move them to lower shelves, about waist height.</span></label></li>
+            <li><label><input type="checkbox" name="c12"> <strong>A sturdy step stool with a bar to hold.</strong> <span class="fix">If not: Never use a chair as a step stool.</span></label></li>
+          </ul>
+        </fieldset>
+        <fieldset class="room">
+          <legend>Bedroom</legend>
+          <ul class="checks">
+            <li><label><input type="checkbox" name="c13"> <strong>A lamp within reach of the bed.</strong> <span class="fix">If not: Put a lamp close to the bed where it's easy to reach.</span></label></li>
+            <li><label><input type="checkbox" name="c14"> <strong>A lit path from bed to bathroom.</strong> <span class="fix">If not: Add night lights; some turn on by themselves when it gets dark.</span></label></li>
+          </ul>
+        </fieldset>
+        <fieldset class="room">
+          <legend>Bathroom</legend>
+          <ul class="checks">
+            <li><label><input type="checkbox" name="c15"> <strong>Non-slip tub or shower floor.</strong> <span class="fix">If not: Add a non-slip rubber mat or self-stick strips.</span></label></li>
+            <li><label><input type="checkbox" name="c16"> <strong>Grab bars by the tub and toilet.</strong> <span class="fix">If not: Install grab bars inside and next to the tub, and next to the toilet.</span></label></li>
+          </ul>
+        </fieldset>
+      </form>
+      <p class="no-print"><button type="button" id="print-list" data-checklist="home_safety">Print this checklist</button> <button type="button" id="clear-list">Clear my ticks</button></p>
+
+      <section aria-labelledby="next-h">
+        <h2 id="next-h">After the walk-through</h2>
+        <ul>
+          <li>Ask your parent's doctor about a falls check. The CDC suggests asking about medicines that cause dizziness, and having eyes checked once a year.</li>
+          <li>If your parent lives alone, think about how they'd get help after a fall. Our <a href="medical-alert-cost-calculator.html">medical alert cost calculator</a> compares plans.</li>
+        </ul>
+      </section>
+
+      <section class="sources" aria-labelledby="sources-h">
+        <h2 id="sources-h">Sources</h2>
+        <ol><li><a href="https://www.cdc.gov/steadi/pdf/steadi-brochure-checkforsafety-508.pdf" rel="noopener">CDC STEADI: Check for Safety, a home fall prevention checklist for older adults</a> (read Dec 30, 2026)</li></ol>
+      </section>
+
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>This site helps families compare products and services. It is not medical, legal or financial advice. In an emergency, call 911.</p>
+      <ul>
+        <li><a href="../how-we-test.html">How we test</a></li>
+        <li><a href="../about.html">About and editorial policy</a></li>
+        <li><a href="../disclosure.html">Disclosure</a></li>
+        <li><a href="../privacy.html">Privacy</a></li>
+      </ul>
+      <p>&copy; <span data-year>2026</span> Safe at Home Parents. Product names and trademarks belong to their owners.</p>
+    </div>
+  </footer>
+  <script src="../assets/analytics.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- Google tag (GA4). Consent first in the EU, UK and Switzerland. ?notrack=1 stops counting this browser. -->
+<script>(function(w,d){var ID='GTM-PENDING',K='ga_consent',N='notrack';try{var q=new URLSearchParams(location.search).get(N);if(q!==null)localStorage.setItem(N,q==='0'?'0':'1');if(localStorage.getItem(N)==='1'){w.siteNoTrack=1;return}}catch(e){}if(navigator.webdriver){w.siteNoTrack=1;return}w.dataLayer=w.dataLayer||[];function g(){dataLayer.push(arguments)}w.gtag=g;var c=null;try{c=localStorage.getItem(K)}catch(e){}g('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});g('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],wait_for_update:500});if(c==='granted'||c==='denied')g('consent','update',{analytics_storage:c});dataLayer.push({'site_name': 'safe_at_home_parents', 'page_language': 'en', 'page_type': 'calculator', 'content_group': 'tools', 'calculator_name': 'medical_alert_cost'});dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+ID;d.head.appendChild(s);function set(v){try{localStorage.setItem(K,v)}catch(e){}g('consent','update',{analytics_storage:v});var b=d.getElementById('ga-consent');if(b)b.remove();var m=d.getElementById('ga-choice-msg');if(m)m.textContent=v==='granted'?'Analytics is on for this browser.':'Analytics is off for this browser.'}d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-ga-choice]');if(t)set(t.getAttribute('data-ga-choice'))});var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(!c&&/^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe))/.test(tz))d.addEventListener('DOMContentLoaded',function(){var b=d.createElement('div');b.id='ga-consent';b.setAttribute('role','region');b.setAttribute('aria-label','Cookie choice');b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;max-width:560px;margin:0 auto;background:#fff;color:#222;border:1px solid #ccc;border-radius:8px;padding:14px 16px;box-shadow:0 4px 16px rgba(0,0,0,.15);font:15px/1.4 system-ui,sans-serif;z-index:9999';b.innerHTML='We\u2019d like to use Google Analytics cookies to count visits. No ads, nothing that names you. <a href="/privacy.html">Privacy policy</a><div style="margin-top:10px;display:flex;gap:8px"><button type="button" data-ga-choice="granted" style="padding:6px 14px;cursor:pointer">Allow</button><button type="button" data-ga-choice="denied" style="padding:6px 14px;cursor:pointer">No thanks</button></div>';d.body.appendChild(b)})})(window,document);</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Draft: remove noindex on launch (see LAUNCH-CHECKLIST.md). -->
+  <meta name="robots" content="noindex">
+  <title>Medical alert cost calculator: compare the real cost of plans | Safe at Home Parents</title>
+  <meta name="description" content="Compare up to three medical alert plans by what they really cost: equipment, monthly monitoring, fall detection and add-ons over the months you&#x27;ll use them.">
+  <link rel="canonical" href="https://safeathomeparents.com/tools/medical-alert-cost-calculator.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Safe at Home Parents">
+  <meta property="og:title" content="Medical alert cost calculator: compare the real cost of plans">
+  <meta property="og:description" content="Compare up to three medical alert plans by what they really cost: equipment, monthly monitoring, fall detection and add-ons over the months you&#x27;ll use them.">
+  <meta property="og:url" content="https://safeathomeparents.com/tools/medical-alert-cost-calculator.html">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://safeathomeparents.com/#org", "name": "Safe at Home Parents", "url": "https://safeathomeparents.com/"}, {"@type": "WebSite", "@id": "https://safeathomeparents.com/#website", "name": "Safe at Home Parents", "url": "https://safeathomeparents.com/", "publisher": {"@id": "https://safeathomeparents.com/#org"}, "inLanguage": "en"}, {"@type": "WebPage", "@id": "https://safeathomeparents.com/tools/medical-alert-cost-calculator.html#page", "url": "https://safeathomeparents.com/tools/medical-alert-cost-calculator.html", "name": "Medical alert cost calculator: compare the real cost of plans", "description": "Compare up to three medical alert plans by what they really cost: equipment, monthly monitoring, fall detection and add-ons over the months you'll use them.", "isPartOf": {"@id": "https://safeathomeparents.com/#website"}, "inLanguage": "en", "dateModified": "2026-12-30"}]}</script>
+  <meta name="theme-color" content="#1f5f8b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5f8b'/%3E%3Ctext x='16' y='22' font-size='15' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3ESH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="../assets/site.js" defer></script>
+  <script>
+  (function () {
+    'use strict';
+    function num(f, n) { var v = parseFloat(f.elements[n] && f.elements[n].value); return isFinite(v) && v >= 0 ? v : 0; }
+    function has(f, i) { return ['equip','setup','ship','monthly','fall','other'].some(function (k) { return (f.elements[k + i].value || '') !== ''; }); }
+    function money(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+    function cell(t) { var td = document.createElement('td'); td.textContent = t; return td; }
+    function run() {
+      var f = document.getElementById('calc-form');
+      var months = Math.round(num(f, 'months'));
+      var body = document.getElementById('results-body');
+      var note = document.getElementById('results-note');
+      body.textContent = '';
+      if (months < 1 || months > 120) { var tr0 = document.createElement('tr'); var td0 = cell('Enter between 1 and 120 months.'); td0.colSpan = 6; td0.className = 'error'; tr0.appendChild(td0); body.appendChild(tr0); return; }
+      var rows = [];
+      for (var i = 1; i <= 3; i++) {
+        if (!has(f, i)) continue;
+        var up = num(f, 'equip' + i) + num(f, 'setup' + i) + num(f, 'ship' + i);
+        var mo = num(f, 'monthly' + i) + num(f, 'fall' + i) + num(f, 'other' + i);
+        var total = up + mo * months;
+        rows.push({ name: (f.elements['name' + i].value || 'Plan ' + i).slice(0, 40), up: up, mo: mo, year: up + mo * Math.min(12, months), total: total, avg: total / months });
+      }
+      if (!rows.length) { var tr1 = document.createElement('tr'); var td1 = cell('Enter prices above.'); td1.colSpan = 6; tr1.appendChild(td1); body.appendChild(tr1); note.textContent = ''; return; }
+      var low = Math.min.apply(null, rows.map(function (r) { return r.total; }));
+      rows.forEach(function (r) {
+        var tr = document.createElement('tr');
+        if (rows.length > 1 && r.total === low) tr.className = 'best';
+        [r.name, money(r.up), money(r.mo), money(r.year), money(r.total), money(r.avg)].forEach(function (t) { tr.appendChild(cell(t)); });
+        body.appendChild(tr);
+      });
+      note.textContent = 'Over ' + months + ' months. ' + (rows.length > 1 ? 'The highlighted row costs least over that period. ' : '') + 'Early cancellation fees and price increases are not included.';
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+      var f = document.getElementById('calc-form');
+      f.addEventListener('input', run);
+      f.addEventListener('submit', function (e) { e.preventDefault(); run(); });
+      run();
+    });
+  })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="draft-banner">Draft site, not public yet.</div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">Safe at Home <span>Parents</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/medical-alert-cost-calculator.html" aria-current="page">Cost calculator</a></li>
+          <li><a href="../tools/home-safety-checklist.html">Safety checklist</a></li>
+          <li><a href="../tools/scam-safe-word-plan.html">Scam plan</a></li>
+          <li><a href="../how-we-test.html">How we test</a></li>
+          <li><a href="../about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <p class="disclosure-line">We earn a commission if you buy through some links on this site, at no extra cost to you. <a href="../disclosure.html">How we make money</a>.</p>
+      <h1>Medical alert cost calculator</h1>
+      <p class="lede">Monthly prices hide the real cost. Enter each plan's prices from the company's own page and see what you'd pay over the months you expect to use it.</p>
+      <p class="meta-line">The first two plans hold example numbers, not any company's price. Replace them with real ones. Nothing you type leaves this page.</p>
+
+      <form class="calc" id="calc-form" novalidate>
+        <label class="months">How many months do you expect to use it? <input type="number" inputmode="numeric" min="1" max="120" step="1" name="months" value="36"></label>
+        <div class="plans">
+        <fieldset class="plan">
+          <legend>Plan 1</legend>
+          <label>Plan name <input type="text" name="name1" value="Plan A (example)" maxlength="40"></label>
+          <label>Equipment price (one time) <span class="unit">$</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="equip1" value="0"></label>
+          <label>Activation or setup fee (one time) <span class="unit">$</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="setup1" value="0"></label>
+          <label>Shipping (one time) <span class="unit">$</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="ship1" value="0"></label>
+          <label>Monthly monitoring fee <span class="unit">$ / month</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="monthly1" value="35"></label>
+          <label>Fall detection add-on <span class="unit">$ / month</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="fall1" value="10"></label>
+          <label>Other monthly add-ons <span class="unit">$ / month</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="other1" value="0"></label>
+        </fieldset>
+        <fieldset class="plan">
+          <legend>Plan 2</legend>
+          <label>Plan name <input type="text" name="name2" value="Plan B (example)" maxlength="40"></label>
+          <label>Equipment price (one time) <span class="unit">$</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="equip2" value="150"></label>
+          <label>Activation or setup fee (one time) <span class="unit">$</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="setup2" value="0"></label>
+          <label>Shipping (one time) <span class="unit">$</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="ship2" value="15"></label>
+          <label>Monthly monitoring fee <span class="unit">$ / month</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="monthly2" value="25"></label>
+          <label>Fall detection add-on <span class="unit">$ / month</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="fall2" value="8"></label>
+          <label>Other monthly add-ons <span class="unit">$ / month</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="other2" value="0"></label>
+        </fieldset>
+        <fieldset class="plan">
+          <legend>Plan 3</legend>
+          <label>Plan name <input type="text" name="name3" value="Plan C" maxlength="40"></label>
+          <label>Equipment price (one time) <span class="unit">$</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="equip3" value=""></label>
+          <label>Activation or setup fee (one time) <span class="unit">$</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="setup3" value=""></label>
+          <label>Shipping (one time) <span class="unit">$</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="ship3" value=""></label>
+          <label>Monthly monitoring fee <span class="unit">$ / month</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="monthly3" value=""></label>
+          <label>Fall detection add-on <span class="unit">$ / month</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="fall3" value=""></label>
+          <label>Other monthly add-ons <span class="unit">$ / month</span> <input type="number" inputmode="decimal" min="0" step="0.01" name="other3" value=""></label>
+        </fieldset>
+        </div>
+        <button type="submit">Compare plans</button>
+      </form>
+
+      <section data-results aria-live="polite" aria-labelledby="results-h">
+        <h2 id="results-h">What each plan costs</h2>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Plan</th><th scope="col">Up front</th><th scope="col">Per month</th><th scope="col">First year</th><th scope="col">Whole period</th><th scope="col">Average per month</th></tr></thead>
+          <tbody id="results-body"><tr><td colspan="6">Enter prices above.</td></tr></tbody>
+        </table></div>
+        <p id="results-note" class="meta-line"></p>
+      </section>
+
+      <section aria-labelledby="ask-h">
+        <h2 id="ask-h">Ask each company before you buy</h2>
+        <ul>
+          <li>Is there a contract, and what does it cost to cancel early?</li>
+          <li>Do I own the device, or do I have to send it back when we cancel?</li>
+          <li>Is fall detection included or an extra monthly fee?</li>
+          <li>Does the price go up after an introductory period?</li>
+          <li>Is there a fee to replace a lost or broken button?</li>
+        </ul>
+        <p>Some Medicare Advantage plans and long-term care policies cover part of the cost. Ask your parent's plan directly. We don't sell or compare insurance plans.</p>
+      </section>
+
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>This site helps families compare products and services. It is not medical, legal or financial advice. In an emergency, call 911.</p>
+      <ul>
+        <li><a href="../how-we-test.html">How we test</a></li>
+        <li><a href="../about.html">About and editorial policy</a></li>
+        <li><a href="../disclosure.html">Disclosure</a></li>
+        <li><a href="../privacy.html">Privacy</a></li>
+      </ul>
+      <p>&copy; <span data-year>2026</span> Safe at Home Parents. Product names and trademarks belong to their owners.</p>
+    </div>
+  </footer>
+  <script src="../assets/analytics.js" defer></script>
+</body>
+</html>

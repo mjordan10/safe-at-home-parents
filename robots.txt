@@ -1,0 +1,3 @@
+# Draft: blocks all crawlers until launch. See LAUNCH-CHECKLIST.md.
+User-agent: *
+Disallow: /
